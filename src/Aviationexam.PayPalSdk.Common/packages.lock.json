@@ -4,9 +4,9 @@
     "net10.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.350, )",
-        "resolved": "3.0.350",
-        "contentHash": "xd14HPiNBikAFcP7s+fTHmg7Vb0THaaXRi0uApcJScPbgNZwPPes8ZjX+IuwteBwOxJBUNsvJSSFyZ2WuZ2B2g=="
+        "requested": "[3.0.354, )",
+        "resolved": "3.0.354",
+        "contentHash": "YNLhRctGEHazSMLbG9mwHjt4Tyl7r2Qd/dZl4OclI0NO2t25M+ZrH/93rDfKKLcWhOGrUjYpBKJYazihnPeMDg=="
       },
       "Microsoft.Extensions.Caching.Abstractions": {
         "type": "Direct",
@@ -223,9 +223,9 @@
     "net11.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.350, )",
-        "resolved": "3.0.350",
-        "contentHash": "xd14HPiNBikAFcP7s+fTHmg7Vb0THaaXRi0uApcJScPbgNZwPPes8ZjX+IuwteBwOxJBUNsvJSSFyZ2WuZ2B2g=="
+        "requested": "[3.0.354, )",
+        "resolved": "3.0.354",
+        "contentHash": "YNLhRctGEHazSMLbG9mwHjt4Tyl7r2Qd/dZl4OclI0NO2t25M+ZrH/93rDfKKLcWhOGrUjYpBKJYazihnPeMDg=="
       },
       "Microsoft.Extensions.Caching.Abstractions": {
         "type": "Direct",
@@ -400,9 +400,9 @@
     "net8.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.350, )",
-        "resolved": "3.0.350",
-        "contentHash": "xd14HPiNBikAFcP7s+fTHmg7Vb0THaaXRi0uApcJScPbgNZwPPes8ZjX+IuwteBwOxJBUNsvJSSFyZ2WuZ2B2g=="
+        "requested": "[3.0.354, )",
+        "resolved": "3.0.354",
+        "contentHash": "YNLhRctGEHazSMLbG9mwHjt4Tyl7r2Qd/dZl4OclI0NO2t25M+ZrH/93rDfKKLcWhOGrUjYpBKJYazihnPeMDg=="
       },
       "Microsoft.Extensions.Caching.Abstractions": {
         "type": "Direct",
@@ -618,9 +618,9 @@
     "net9.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.350, )",
-        "resolved": "3.0.350",
-        "contentHash": "xd14HPiNBikAFcP7s+fTHmg7Vb0THaaXRi0uApcJScPbgNZwPPes8ZjX+IuwteBwOxJBUNsvJSSFyZ2WuZ2B2g=="
+        "requested": "[3.0.354, )",
+        "resolved": "3.0.354",
+        "contentHash": "YNLhRctGEHazSMLbG9mwHjt4Tyl7r2Qd/dZl4OclI0NO2t25M+ZrH/93rDfKKLcWhOGrUjYpBKJYazihnPeMDg=="
       },
       "Microsoft.Extensions.Caching.Abstractions": {
         "type": "Direct",
