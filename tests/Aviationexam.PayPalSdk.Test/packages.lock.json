@@ -4,9 +4,9 @@
     "net10.0": {
       "MartinCostello.Logging.XUnit.v3": {
         "type": "Direct",
-        "requested": "[0.7.1, )",
-        "resolved": "0.7.1",
-        "contentHash": "PItxZ/IMLakJ86TlTLxqfVyo9IRL4oDpcv951YPq5ar6WzU7x5hkRYeGFfdhb+tU+G0bXz45it7xEPGdrZSo9g==",
+        "requested": "[0.7.2, )",
+        "resolved": "0.7.2",
+        "contentHash": "EP1+dLpITUxkcW456eyskNwO/UzD/Sgf62AfUBfRAYtONeIWtlhQhw/K/547ukLO3pWdDsEYobJV0i2eNr/lPQ==",
         "dependencies": {
           "Microsoft.Extensions.Logging": "10.0.0",
           "xunit.v3.extensibility.core": "2.0.1"
@@ -588,9 +588,9 @@
     "net11.0": {
       "MartinCostello.Logging.XUnit.v3": {
         "type": "Direct",
-        "requested": "[0.7.1, )",
-        "resolved": "0.7.1",
-        "contentHash": "PItxZ/IMLakJ86TlTLxqfVyo9IRL4oDpcv951YPq5ar6WzU7x5hkRYeGFfdhb+tU+G0bXz45it7xEPGdrZSo9g==",
+        "requested": "[0.7.2, )",
+        "resolved": "0.7.2",
+        "contentHash": "EP1+dLpITUxkcW456eyskNwO/UzD/Sgf62AfUBfRAYtONeIWtlhQhw/K/547ukLO3pWdDsEYobJV0i2eNr/lPQ==",
         "dependencies": {
           "Microsoft.Extensions.Logging": "10.0.0",
           "xunit.v3.extensibility.core": "2.0.1"
@@ -1081,9 +1081,9 @@
     "net8.0": {
       "MartinCostello.Logging.XUnit.v3": {
         "type": "Direct",
-        "requested": "[0.7.1, )",
-        "resolved": "0.7.1",
-        "contentHash": "PItxZ/IMLakJ86TlTLxqfVyo9IRL4oDpcv951YPq5ar6WzU7x5hkRYeGFfdhb+tU+G0bXz45it7xEPGdrZSo9g==",
+        "requested": "[0.7.2, )",
+        "resolved": "0.7.2",
+        "contentHash": "EP1+dLpITUxkcW456eyskNwO/UzD/Sgf62AfUBfRAYtONeIWtlhQhw/K/547ukLO3pWdDsEYobJV0i2eNr/lPQ==",
         "dependencies": {
           "Microsoft.Extensions.Logging": "8.0.1",
           "xunit.v3.extensibility.core": "2.0.1"
@@ -1656,9 +1656,9 @@
     "net9.0": {
       "MartinCostello.Logging.XUnit.v3": {
         "type": "Direct",
-        "requested": "[0.7.1, )",
-        "resolved": "0.7.1",
-        "contentHash": "PItxZ/IMLakJ86TlTLxqfVyo9IRL4oDpcv951YPq5ar6WzU7x5hkRYeGFfdhb+tU+G0bXz45it7xEPGdrZSo9g==",
+        "requested": "[0.7.2, )",
+        "resolved": "0.7.2",
+        "contentHash": "EP1+dLpITUxkcW456eyskNwO/UzD/Sgf62AfUBfRAYtONeIWtlhQhw/K/547ukLO3pWdDsEYobJV0i2eNr/lPQ==",
         "dependencies": {
           "Microsoft.Extensions.Logging": "8.0.1",
           "xunit.v3.extensibility.core": "2.0.1"
